@@ -1,5 +1,3 @@
-Welcome to the RPi-Solar-Forecast wiki!
-
 # How to use a Rasberry Pi with SolarForecastArbiter to generate solar forecasts
 Will Hobbs
 2021-07-22
